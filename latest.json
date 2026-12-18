@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.1.0.exe",
-  "sha256": "465fb7af7a74cace7a92da2201cf07c2033298fbbd37745d9a0f26f30e66a5da",
-  "notes": "Đổi tên thành ANDROMEDA.",
+  "version": "1.1.1",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.1.1.exe",
+  "sha256": "d9f628f58e725eadb14fbbd85ed55565e7ef348dcdbd9a88600d6f8769d62867",
+  "notes": "Tên mới ANDROMEDA, biểu tượng và giao diện mới.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
