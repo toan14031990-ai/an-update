@@ -1,0 +1,7 @@
+{
+  "version": "1.0.4",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.0.4.exe",
+  "sha256": "de964ec6c53afa00c83ec4ff41c10ebf190edcfc847a8c8eddc27e0902d5ccb9",
+  "notes": "Không cần nhập khóa: An dùng máy chủ An. Tự đổi model khi Google quá tải.",
+  "server_url": "https://an-proxy.toan14031990.workers.dev"
+}
