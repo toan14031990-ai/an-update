@@ -1,7 +1,7 @@
 {
-  "version": "1.9.8",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.8.exe",
-  "sha256": "289f09ff4a593065d95d9caea07f0eb3f05077ae4749548f9c265fc0a01fc52f",
-  "notes": "Excel/Word: ghi thẳng 1 lần, không bấm chuột từng bước nữa. Nhận diện tường, vách, cột, cửa, cửa sổ, WC, kèo, xà gồ trên bản vẽ. Cập nhật từ xa nhanh hơn (1 phút).",
+  "version": "1.9.9",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.9.exe",
+  "sha256": "bda4c6fa07ad54f6288bbd15fa354debc19ec00ab08970915590c2e3f9e5e8ef",
+  "notes": "ANDROMEDA tự học bảng ký hiệu từ file DXF ghi chú (đã nạp sẵn bảng của anh Toản). Excel/Word ghi thẳng 1 lần. Nhận diện tường, cửa, cột, WC, kèo trên bản vẽ.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
