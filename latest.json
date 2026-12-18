@@ -1,7 +1,7 @@
 {
-  "version": "1.1.2",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.1.2.exe",
-  "sha256": "67e54231ea2c0c1f899ee4ba24a9d0d8d407f06bf14e18c5ecd99f334034f034",
-  "notes": "Sửa biểu tượng trên thanh tiêu đề và taskbar.",
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.2.0.exe",
+  "sha256": "e92d55a6023205b478f5e56e1cab06175d8d55bff109489c88980923391e0622",
+  "notes": "Đăng nhập bằng Google, xem lượt dùng hôm nay.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
