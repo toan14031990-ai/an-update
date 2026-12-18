@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.6.0.exe",
-  "sha256": "1cdd0c1d53065f628d9d4ea86cfa5bcc6f980e757e483254800c782a7fa595a1",
-  "notes": "Suy luận sâu cho câu khó (lập kế hoạch, tra cứu, tự soát lỗi rồi sửa). Trợ lý đa ngành. Tự học: bấm 👍 hoặc Sửa để gửi kinh nghiệm, quản trị viên duyệt. Thêm công cụ chạy Python để tính toán và đọc trang web.",
+  "version": "1.7.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.7.0.exe",
+  "sha256": "0282350ead5c7ec785a00122c80800f37646e6d8cbdff59c41e6af0da9ab242b",
+  "notes": "Kết nối hai chiều với Claude trên máy quản trị: Claude giao việc cho ANDROMEDA, ANDROMEDA hỏi Claude khi gặp câu khó.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
