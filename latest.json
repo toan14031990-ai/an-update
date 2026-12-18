@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.4.0.exe",
-  "sha256": "1b9804df483c7b88d1fa942b8125aca5af318126b221f770318feb98a8d3aa8e",
-  "notes": "Tài khoản: dùng thử 10 ngày, hiện số ngày còn lại; quản trị viên có nút Quản lý người dùng.",
+  "version": "1.5.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.5.0.exe",
+  "sha256": "1363b08b2b95449c6b64c44f6c6de599c6bc88c10e0d51266a3c917c0541db80",
+  "notes": "Tìm trên Google, câu khó suy nghĩ kỹ hơn, tự soát số liệu, kho tài liệu chung trên máy chủ, tìm được khi gõ sai.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
