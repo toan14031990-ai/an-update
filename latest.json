@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.1.1.exe",
-  "sha256": "d9f628f58e725eadb14fbbd85ed55565e7ef348dcdbd9a88600d6f8769d62867",
-  "notes": "Tên mới ANDROMEDA, biểu tượng và giao diện mới.",
+  "version": "1.1.2",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.1.2.exe",
+  "sha256": "67e54231ea2c0c1f899ee4ba24a9d0d8d407f06bf14e18c5ecd99f334034f034",
+  "notes": "Sửa biểu tượng trên thanh tiêu đề và taskbar.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
