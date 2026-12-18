@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.7.0.exe",
-  "sha256": "0282350ead5c7ec785a00122c80800f37646e6d8cbdff59c41e6af0da9ab242b",
-  "notes": "Kết nối hai chiều với Claude trên máy quản trị: Claude giao việc cho ANDROMEDA, ANDROMEDA hỏi Claude khi gặp câu khó.",
+  "version": "1.8.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.8.0.exe",
+  "sha256": "7c1c20148df13ce6fad86ef091871d7efb6a7effd5e40a0d97cd81059d10a981",
+  "notes": "Tự lên mạng tìm, đọc, tải văn bản và tiêu chuẩn, mã hóa vào kho theo từng Điều. Câu khó được bộ não thứ hai kiểm tra chéo. File Word, Excel trình bày đẹp hơn.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
