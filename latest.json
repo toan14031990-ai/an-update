@@ -1,7 +1,7 @@
 {
-  "version": "1.9.6",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.6.exe",
-  "sha256": "b4f4f3ec725347c1de991da270c34d0defdf52cf924101d58a696bcb2e5c8541",
-  "notes": "Ra lệnh là làm luôn, không hỏi từng cú bấm nữa (xóa, gửi, thanh toán, mật khẩu, chạy lệnh vẫn hỏi). Có nút Kiểm tra cập nhật; quản trị có thể cập nhật từ xa.",
+  "version": "1.9.7",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.7.exe",
+  "sha256": "38961702fca78a58a482c1c5e7fa2a4c286f9a8a8477cc5164f0db051c7b6d74",
+  "notes": "Ra lệnh là làm luôn, không hỏi từng cú bấm. Các bước làm gom vào 1 dòng gọn, xong mới hiện kết quả. Có nút Kiểm tra cập nhật; quản trị cập nhật từ xa được.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
