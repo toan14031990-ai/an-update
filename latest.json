@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.5.0.exe",
-  "sha256": "1363b08b2b95449c6b64c44f6c6de599c6bc88c10e0d51266a3c917c0541db80",
-  "notes": "Tìm trên Google, câu khó suy nghĩ kỹ hơn, tự soát số liệu, kho tài liệu chung trên máy chủ, tìm được khi gõ sai.",
+  "version": "1.6.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.6.0.exe",
+  "sha256": "1cdd0c1d53065f628d9d4ea86cfa5bcc6f980e757e483254800c782a7fa595a1",
+  "notes": "Suy luận sâu cho câu khó (lập kế hoạch, tra cứu, tự soát lỗi rồi sửa). Trợ lý đa ngành. Tự học: bấm 👍 hoặc Sửa để gửi kinh nghiệm, quản trị viên duyệt. Thêm công cụ chạy Python để tính toán và đọc trang web.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
