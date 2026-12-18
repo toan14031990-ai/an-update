@@ -1,7 +1,7 @@
 {
-  "version": "1.9.7",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.7.exe",
-  "sha256": "38961702fca78a58a482c1c5e7fa2a4c286f9a8a8477cc5164f0db051c7b6d74",
-  "notes": "Ra lệnh là làm luôn, không hỏi từng cú bấm. Các bước làm gom vào 1 dòng gọn, xong mới hiện kết quả. Có nút Kiểm tra cập nhật; quản trị cập nhật từ xa được.",
+  "version": "1.9.8",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.8.exe",
+  "sha256": "289f09ff4a593065d95d9caea07f0eb3f05077ae4749548f9c265fc0a01fc52f",
+  "notes": "Excel/Word: ghi thẳng 1 lần, không bấm chuột từng bước nữa. Nhận diện tường, vách, cột, cửa, cửa sổ, WC, kèo, xà gồ trên bản vẽ. Cập nhật từ xa nhanh hơn (1 phút).",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
