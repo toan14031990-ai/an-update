@@ -1,7 +1,7 @@
 {
-  "version": "1.9.4",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.4.exe",
-  "sha256": "5d9f5aab78a0c43678b223c7d64f26f1136346d663842af6b4eeecf877631602",
-  "notes": "Sửa lỗi \"User location is not supported\": ANDROMEDA tự chuyển sang nguồn AI dự phòng. Nhận tường, vách, cửa, cầu thang trên bản vẽ tốt hơn.",
+  "version": "1.9.5",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.5.exe",
+  "sha256": "0914e12f5b9bf2a68597705ad0ff90de12a8d901170d5ae2fa02d508792c7fdf",
+  "notes": "Xin phép điều khiển máy chỉ hỏi 1 lần: bấm \"Đồng ý cho cả việc này\". Chạy lệnh, xóa, gửi, thanh toán, mật khẩu vẫn hỏi riêng.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
