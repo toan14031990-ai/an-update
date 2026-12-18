@@ -1,7 +1,7 @@
 {
-  "version": "1.9.1",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.1.exe",
-  "sha256": "ded8332d5d5215c3248c4d7b08ccb1b1a4c1f611b60adad0032e828c7e9aeb77",
-  "notes": "Chữ tốc ký TINH KÝ: kho tài liệu gọn gấp đôi, AI đọc nhanh hơn. Kho nén nhỏ hơn 5 lần, tra lại nhanh gấp 20 lần. Rút bộ xương bản vẽ CAD. Trả lời ngay câu đã được chấm 👍. Máy quản trị viên: ANDROMEDA giao việc và chấm bài cho nhân viên Antigravity, ChatGPT.",
+  "version": "1.9.2",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.2.exe",
+  "sha256": "0bd2af8767d334c9dde83de1afb637725326afdae7b5aedd1646a7fb185c54f2",
+  "notes": "Chữ tốc ký TINH KÝ: kho tài liệu gọn gấp đôi, AI đọc nhanh hơn. Kho nén nhỏ hơn 5 lần, tra lại nhanh gấp 20 lần. Rút bộ xương bản vẽ CAD. Trả lời ngay câu đã được chấm 👍. Máy quản trị viên (hiện từng bước lên khung chat): ANDROMEDA giao việc và chấm bài cho nhân viên Antigravity, ChatGPT. Sửa lỗi lối tắt đôi khi không mở được ANDROMEDA.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
