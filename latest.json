@@ -1,7 +1,7 @@
 {
-  "version": "1.9.10",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.10.exe",
-  "sha256": "dae51cb2c2ba3c17a5560112af2a09d7ce113841eb8c43c8fc7d8bbc7f7980d1",
-  "notes": "Nhận diện bản vẽ tốt hơn nhiều: luyện trên 900 mặt bằng giả (tường ngắn, cửa sổ, WC, trục, dim nhận theo hình dáng, kể cả layer lạ, bản vẽ xoay).",
+  "version": "1.9.11",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.11.exe",
+  "sha256": "34b95d6166a9aada53c006fbd7694a6c685788ef04043fb5853458048da0a305",
+  "notes": "Nhận diện thêm cửa cuốn/cửa xưởng, cột thép chữ H, thang hàng, bàn ghế, thiết bị vệ sinh, tim trục theo nét chấm gạch. Có thư viện block mẫu: chèn đúng block (copy, không vẽ lại).",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
