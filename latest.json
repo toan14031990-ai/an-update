@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.0.4.exe",
-  "sha256": "de964ec6c53afa00c83ec4ff41c10ebf190edcfc847a8c8eddc27e0902d5ccb9",
-  "notes": "Không cần nhập khóa: An dùng máy chủ An. Tự đổi model khi Google quá tải.",
+  "version": "1.1.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.1.0.exe",
+  "sha256": "465fb7af7a74cace7a92da2201cf07c2033298fbbd37745d9a0f26f30e66a5da",
+  "notes": "Đổi tên thành ANDROMEDA.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
