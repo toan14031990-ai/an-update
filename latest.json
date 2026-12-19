@@ -1,7 +1,7 @@
 {
-  "version": "1.9.12",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.12.exe",
-  "sha256": "1401cf90a9591ffdd2c820c3022b0d7bfb7a016e417be44811b7741fde988e73",
-  "notes": "Thư viện block có bảng tổng hợp (hình, mô tả, layer, chỉ dẫn PCCC): ANDROMEDA tự học bảng khi nạp thư viện, luôn dùng bản thư viện mới nhất.",
+  "version": "1.9.13",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.13.exe",
+  "sha256": "0b19a84a2a2d08d10402835bba238a30ad55af279e3691b9e699a249e7fbd20d",
+  "notes": "Đọc được bảng tổng hợp thư viện block lớn (trên 99 dòng), nhận đúng tên layer tiếng Việt có dấu cách.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
