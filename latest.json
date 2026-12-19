@@ -1,7 +1,7 @@
 {
-  "version": "1.9.11",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.11.exe",
-  "sha256": "34b95d6166a9aada53c006fbd7694a6c685788ef04043fb5853458048da0a305",
-  "notes": "Nhận diện thêm cửa cuốn/cửa xưởng, cột thép chữ H, thang hàng, bàn ghế, thiết bị vệ sinh, tim trục theo nét chấm gạch. Có thư viện block mẫu: chèn đúng block (copy, không vẽ lại).",
+  "version": "1.9.12",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.12.exe",
+  "sha256": "1401cf90a9591ffdd2c820c3022b0d7bfb7a016e417be44811b7741fde988e73",
+  "notes": "Thư viện block có bảng tổng hợp (hình, mô tả, layer, chỉ dẫn PCCC): ANDROMEDA tự học bảng khi nạp thư viện, luôn dùng bản thư viện mới nhất.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
