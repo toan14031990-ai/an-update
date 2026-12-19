@@ -1,7 +1,7 @@
 {
-  "version": "1.9.13",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.13.exe",
-  "sha256": "0b19a84a2a2d08d10402835bba238a30ad55af279e3691b9e699a249e7fbd20d",
-  "notes": "Đọc được bảng tổng hợp thư viện block lớn (trên 99 dòng), nhận đúng tên layer tiếng Việt có dấu cách.",
+  "version": "1.9.14",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/An_Setup_1.9.14.exe",
+  "sha256": "0d456a59f03ccfccb75daef7b759c2f4f34e4acbc1956bbef6b5cc06c9b61422",
+  "notes": "Thư viện block V6: tìm mẫu theo tên + kích thước (vd 'cửa đi 1 cánh 900'), bỏ qua mẫu đang chờ anh kiểm tra.",
   "server_url": "https://an-proxy.toan14031990.workers.dev"
 }
