@@ -1,6 +1,6 @@
 {
-  "version": "0.14.2",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.14.2.zip",
-  "sha256": "7370eba309bbc93bfd7a0b1e20eb70e4e69b439dd0566474e6c1b52e11471ad6",
-  "notes": "Sửa Thêm mặt cắt không hiện bảng chọn; kéo cửa đi không làm mất cửa sổ; trang đăng nhập mở bằng Google Chrome"
+  "version": "0.14.3",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.14.3.zip",
+  "sha256": "6999f759df3203bb2031d1232a01c8ea85db51bd282e483024cff16ad8e9d075",
+  "notes": "Bấm đúp \"Thêm mặt cắt\" không còn làm bảng chọn tắt ngay; dòng báo trên tờ tổng hợp không che hình"
 }
