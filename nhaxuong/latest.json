@@ -1,6 +1,6 @@
 {
-  "version": "0.14.3",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.14.3.zip",
-  "sha256": "6999f759df3203bb2031d1232a01c8ea85db51bd282e483024cff16ad8e9d075",
-  "notes": "Bấm đúp \"Thêm mặt cắt\" không còn làm bảng chọn tắt ngay; dòng báo trên tờ tổng hợp không che hình"
+  "version": "0.15.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.15.0.zip",
+  "sha256": "f981a1d02c412e35ed4e5160d858d452f6dc27dfeb677708c58300e569aef2f8",
+  "notes": "Thêm khu vệ sinh theo số người nam, nữ: tự đặt cạnh thang ở từng tầng, có ô thoáng trên cao, kéo được sang gian khác; xí bệt, tiểu nam, lavabo vẽ theo tệp CAD mẫu"
 }
