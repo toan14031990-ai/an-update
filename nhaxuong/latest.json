@@ -1,6 +1,6 @@
 {
-  "version": "0.17.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.17.0.zip",
-  "sha256": "2bc55cd84dfca74e4fef3d06288ef1dd99d1a44fd2b5d03d0b5b15b325baf33f",
-  "notes": "Tường chắn mái có ô chọn Có / Không; theo bản vẽ mẫu: cầu trục trên mặt cắt, lan can cầu thang, hatch nền, bê tông, tường; mẫu khu vệ sinh thứ 4: xí, tiểu một dãy"
+  "version": "0.17.1",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.17.1.zip",
+  "sha256": "9823793439801eac2d92dd03169b7856b8367ff0188187aa596b74d1de42afbd",
+  "notes": "Sửa khu vệ sinh đứng sát buồng thang; SketchUp: bu lông chân cột khớp với nền và móng"
 }
