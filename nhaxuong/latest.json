@@ -1,6 +1,6 @@
 {
-  "version": "0.15.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.15.0.zip",
-  "sha256": "f981a1d02c412e35ed4e5160d858d452f6dc27dfeb677708c58300e569aef2f8",
-  "notes": "Thêm khu vệ sinh theo số người nam, nữ: tự đặt cạnh thang ở từng tầng, có ô thoáng trên cao, kéo được sang gian khác; xí bệt, tiểu nam, lavabo vẽ theo tệp CAD mẫu"
+  "version": "0.16.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.16.0.zip",
+  "sha256": "522b9733639141be7ad2eab857730a49a8f206cadf1b7d70677d5359164d201c",
+  "notes": "Xuất mô hình SketchUp; bản vẽ chi tiết kiểu mới; tính bản đế, bu lông neo chân cột; nóc gió Có / Không; 3 mẫu khu vệ sinh để chọn; cốt sân -0.200"
 }
