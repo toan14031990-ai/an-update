@@ -1,6 +1,6 @@
 {
-  "version": "0.16.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.16.0.zip",
-  "sha256": "522b9733639141be7ad2eab857730a49a8f206cadf1b7d70677d5359164d201c",
-  "notes": "Xuất mô hình SketchUp; bản vẽ chi tiết kiểu mới; tính bản đế, bu lông neo chân cột; nóc gió Có / Không; 3 mẫu khu vệ sinh để chọn; cốt sân -0.200"
+  "version": "0.17.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.17.0.zip",
+  "sha256": "2bc55cd84dfca74e4fef3d06288ef1dd99d1a44fd2b5d03d0b5b15b325baf33f",
+  "notes": "Tường chắn mái có ô chọn Có / Không; theo bản vẽ mẫu: cầu trục trên mặt cắt, lan can cầu thang, hatch nền, bê tông, tường; mẫu khu vệ sinh thứ 4: xí, tiểu một dãy"
 }
