@@ -1,6 +1,6 @@
 {
-  "version": "0.18.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.18.0.zip",
-  "sha256": "d709489e9d5be1086a2d85d0cb04df841a80d4d7263c6718415f1068f49f6226",
-  "notes": "Tên mới ARCHITECTURAL DESIGN - NT, logo NT và số liên hệ trên khung tên, mặt tiền; 2 mẫu mặt tiền có vách kính; tường bao mặc định xây 1,1 m và panel; nút Xuất khối lượng ra Excel; sửa xuất ETABS"
+  "version": "0.19.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.19.0.zip",
+  "sha256": "810e84ae6e05fa2a830e31851b1dab25ecda8c6397c0cf0a386845231594971d",
+  "notes": "Nhà mẫu 3 tầng cửa kính mặt tiền; hàng rào, cổng, nhà bảo vệ trong SketchUp; thực đơn quay video SketchUp; sửa treo khi thiết kế thép với ETABS"
 }
