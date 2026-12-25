@@ -1,6 +1,6 @@
 {
-  "version": "0.19.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.19.0.zip",
-  "sha256": "810e84ae6e05fa2a830e31851b1dab25ecda8c6397c0cf0a386845231594971d",
-  "notes": "Nhà mẫu 3 tầng cửa kính mặt tiền; hàng rào, cổng, nhà bảo vệ trong SketchUp; thực đơn quay video SketchUp; sửa treo khi thiết kế thép với ETABS"
+  "version": "0.20.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.20.0.zip",
+  "sha256": "2649a3113189be4767b94ed3574fb0e13b27f1b94ead72331fa82590482b3f77",
+  "notes": "Bộ cài và tự cập nhật kèm add-in Revit 2026: dựng mô hình, mặt tiền, xoay quay video"
 }
