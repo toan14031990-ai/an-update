@@ -1,6 +1,6 @@
 {
-  "version": "0.20.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.20.0.zip",
-  "sha256": "2649a3113189be4767b94ed3574fb0e13b27f1b94ead72331fa82590482b3f77",
-  "notes": "Bộ cài và tự cập nhật kèm add-in Revit 2026: dựng mô hình, mặt tiền, xoay quay video"
+  "version": "0.20.1",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.20.1.zip",
+  "sha256": "00c4c06d793c763dc5440f11ef2cb50ce679b1211c467a73aad55a98bd79c372",
+  "notes": "Rà soát khoang cháy theo QCVN 06:2022, hai nhà mẫu 3 tầng bậc chịu lửa III; video SketchUp giữ nhà giữa khung hình, có hố móng; tệp .dae không còn cọc, vật liệu rõ hơn"
 }
