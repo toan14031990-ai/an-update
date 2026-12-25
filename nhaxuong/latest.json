@@ -1,6 +1,6 @@
 {
-  "version": "0.17.2",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.17.2.zip",
-  "sha256": "d17575d885b3b60f7900e1e894c7712b8546c10c99579f227cc3e0a72664c420",
-  "notes": "Theo bản vẽ mẫu: đường dẫn ghi chú 45°, căn chữ và mã cửa, hatch, màu, phông chữ"
+  "version": "0.18.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.18.0.zip",
+  "sha256": "d709489e9d5be1086a2d85d0cb04df841a80d4d7263c6718415f1068f49f6226",
+  "notes": "Tên mới ARCHITECTURAL DESIGN - NT, logo NT và số liên hệ trên khung tên, mặt tiền; 2 mẫu mặt tiền có vách kính; tường bao mặc định xây 1,1 m và panel; nút Xuất khối lượng ra Excel; sửa xuất ETABS"
 }
