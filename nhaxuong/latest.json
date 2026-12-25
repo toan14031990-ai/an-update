@@ -1,6 +1,6 @@
 {
-  "version": "0.17.1",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.17.1.zip",
-  "sha256": "9823793439801eac2d92dd03169b7856b8367ff0188187aa596b74d1de42afbd",
-  "notes": "Sửa khu vệ sinh đứng sát buồng thang; SketchUp: bu lông chân cột khớp với nền và móng"
+  "version": "0.17.2",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.17.2.zip",
+  "sha256": "d17575d885b3b60f7900e1e894c7712b8546c10c99579f227cc3e0a72664c420",
+  "notes": "Theo bản vẽ mẫu: đường dẫn ghi chú 45°, căn chữ và mã cửa, hatch, màu, phông chữ"
 }
