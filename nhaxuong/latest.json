@@ -1,6 +1,6 @@
 {
-  "version": "0.20.1",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.20.1.zip",
-  "sha256": "00c4c06d793c763dc5440f11ef2cb50ce679b1211c467a73aad55a98bd79c372",
-  "notes": "Rà soát khoang cháy theo QCVN 06:2022, hai nhà mẫu 3 tầng bậc chịu lửa III; video SketchUp giữ nhà giữa khung hình, có hố móng; tệp .dae không còn cọc, vật liệu rõ hơn"
+  "version": "0.21.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.21.0.zip",
+  "sha256": "afae2c2a3d7747e31a0977383ace5db36cd536bf775e99fdcfa10f4b1f483b01",
+  "notes": "Lập tiến độ thi công, xuất Excel và Microsoft Project; tự quay video thi công; chọn kiểu cửa ngay trên khung xem: 1 cánh, 2 cánh, vật liệu, chiều mở; nhà mẫu 3 tầng khung bê tông; dự toán có sẵn giá vật liệu mẫu"
 }
