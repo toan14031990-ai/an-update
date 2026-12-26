@@ -1,6 +1,6 @@
 {
-  "version": "0.21.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.21.0.zip",
-  "sha256": "afae2c2a3d7747e31a0977383ace5db36cd536bf775e99fdcfa10f4b1f483b01",
-  "notes": "Lập tiến độ thi công, xuất Excel và Microsoft Project; tự quay video thi công; chọn kiểu cửa ngay trên khung xem: 1 cánh, 2 cánh, vật liệu, chiều mở; nhà mẫu 3 tầng khung bê tông; dự toán có sẵn giá vật liệu mẫu"
+  "version": "0.22.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.22.0.zip",
+  "sha256": "faf55c48bc246874df87d9b951593f1f572cfe5eb525a667df1095299eb62e23",
+  "notes": "Thiết kế nhà văn phòng nhiều tầng đứng riêng; sửa tay trên CAD rồi nhập lại: kết cấu, khối lượng, dự toán, tiến độ tính lại theo; đổi kích thước cửa ngay trên khung xem; mặt bằng, mặt đứng, PDF có màu, lưới trục nét đứt; nóc gió ngắn lại ở đầu hồi; mặt cắt qua buồng thang vẽ đủ cột; liên kết bu lông, cột, kèo vẽ đủ hơn"
 }
