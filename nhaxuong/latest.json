@@ -1,6 +1,6 @@
 {
-  "version": "0.24.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.24.0.zip",
-  "sha256": "62f1ae25018315fdc0b066f17b69c6cfcdeab46b1c999c847bc60c28903f2c1f",
-  "notes": "Đổi tên phần mềm thành NT-FACTORY; bản vẽ song ngữ Việt và Trung, Anh hoặc Hàn; cột thép hình H và cột vát; lối vào từ trên cao cho chữa cháy ở nhà văn phòng; sửa đài cọc ghép ở khe nhiệt; bổ sung chú thích nhãn hiệu và giấy phép thư viện"
+  "version": "0.25.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.25.0.zip",
+  "sha256": "b1e3da244ba3e751fb76245e8563133df44620fc11a42d54af79124bdf701320",
+  "notes": "Ô Cầu trục Có / Không ngay trang nhập gọn, cầu trục vẽ đúng tầng trên cùng; tự tăng cỡ thép và hạ đáy móng khi không đạt, hết lỗi dừng giữa chừng ở nhà cao có nóc gió; báo ngay khi nhập kích thước, cao trần vô lý hoặc khi cột vát không dùng được; hộp gợi ý tự xuống dòng; bổ sung câu dịch, sửa tờ sơ đồ khung tiếng Anh tràn khung"
 }
