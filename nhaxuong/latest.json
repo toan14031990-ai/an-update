@@ -1,6 +1,6 @@
 {
-  "version": "0.22.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.22.0.zip",
-  "sha256": "faf55c48bc246874df87d9b951593f1f572cfe5eb525a667df1095299eb62e23",
-  "notes": "Thiết kế nhà văn phòng nhiều tầng đứng riêng; sửa tay trên CAD rồi nhập lại: kết cấu, khối lượng, dự toán, tiến độ tính lại theo; đổi kích thước cửa ngay trên khung xem; mặt bằng, mặt đứng, PDF có màu, lưới trục nét đứt; nóc gió ngắn lại ở đầu hồi; mặt cắt qua buồng thang vẽ đủ cột; liên kết bu lông, cột, kèo vẽ đủ hơn"
+  "version": "0.23.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.23.0.zip",
+  "sha256": "074a49aea4cd7e919056b76c4f3defffbb3517aa3169eb4b5990f0b8fbfe9c12",
+  "notes": "Thuyết minh kiến trúc, kết cấu, biện pháp thi công ra Word và PDF; trích chi tiết (lệnh TCT) cho cả kiến trúc, kết cấu; nhập khảo sát địa chất, tính móng cọc; trần và đèn theo độ rọi; mặt tiền full kính, sân đường, mặt bằng tổng thể; lối vào từ trên cao cho chữa cháy; video thi công có ép cọc, xe và cây thật"
 }
