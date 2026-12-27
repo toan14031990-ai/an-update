@@ -1,6 +1,6 @@
 {
-  "version": "0.27.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.27.0.zip",
-  "sha256": "e0864909bcd9e6942897043f499af11bb2cc9085ca7bfad0eff09d21ad419332",
-  "notes": "Thêm, xoá, đổi loại mọi cửa ngay trên khung xem (cửa đi, cửa sổ, cửa cuốn, louver, cửa kính); bấm nan chớp trên mặt đứng để đổi kích thước hoặc xoá; cửa sổ 2, 3 hoặc 4 ô kính; Ctrl+Z quay lại, Ctrl+Y làm lại; cảnh báo khi xoá cửa làm thiếu lối thoát nạn hoặc lối vào chữa cháy"
+  "version": "0.29.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.29.0.zip",
+  "sha256": "7649605290d5198fb0836c009cf40a23fc1d6378ef37641fcf7c26e4725614a3",
+  "notes": "Bảng chọn màu vách ngoài; thang lên mái đặt ở góc nhà, có trên mặt bằng mọi tầng, kéo quanh bốn mặt tường (phương án cũ chưa dời thang bằng tay thì thang tự về góc nhà); thêm mẫu WC 5 và mặt tiền 5; thêm các tờ chi tiết kết cấu và chi tiết kiến trúc xưởng, số tờ kết cấu phía sau dịch đi; cột vát ở tầng trên cùng của nhà thép nhiều tầng; nút Xuất ETABS và Xuất Revit trên hộp thoại; xưởng nhiều tầng tự có louver phía trên cửa sổ (phương án đã lưu mở lại sẽ có thêm); video thi công có khu công nghiệp xung quanh và nhạc nền tự chọn; phương án cũ đã chọn màu tường thì đầu hồi cũng theo màu đó"
 }
