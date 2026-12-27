@@ -1,6 +1,6 @@
 {
-  "version": "0.26.0",
-  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.26.0.zip",
-  "sha256": "f076adeeab2400ef5db935fc19d375bb2d670ae50f7190f4a1b2191bb300a6f1",
-  "notes": "Sửa lỗi thiếu xà gồ tường ở nhà có văn phòng trong xưởng: hồ sơ, dự toán đã xuất cho loại nhà này nên xuất lại; nhập số và bấm chọn ra hình nhanh hơn, lập bộ bản vẽ nhanh hơn; thêm, xoá khu WC ở trang nhập gọn, mỗi khu có số người và mẫu riêng; nhà thép một tầng cao từ 13 m có thanh chống giữa cột; hiểu số tầng trong mô tả bằng chữ, tự chọn đỉnh cột nhà nhiều tầng; nêu rõ tên cấu kiện không đạt; sửa các tờ kết cấu KC-06, KC-07, KC-11, KC-14"
+  "version": "0.27.0",
+  "url": "https://raw.githubusercontent.com/toan14031990-ai/an-update/main/nhaxuong/NhaXuong_0.27.0.zip",
+  "sha256": "e0864909bcd9e6942897043f499af11bb2cc9085ca7bfad0eff09d21ad419332",
+  "notes": "Thêm, xoá, đổi loại mọi cửa ngay trên khung xem (cửa đi, cửa sổ, cửa cuốn, louver, cửa kính); bấm nan chớp trên mặt đứng để đổi kích thước hoặc xoá; cửa sổ 2, 3 hoặc 4 ô kính; Ctrl+Z quay lại, Ctrl+Y làm lại; cảnh báo khi xoá cửa làm thiếu lối thoát nạn hoặc lối vào chữa cháy"
 }
